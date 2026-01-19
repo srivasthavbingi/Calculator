@@ -1,0 +1,114 @@
+:root{
+  --bg: #0f1724;
+  --panel: #111827;
+  --accent: #10b981;
+  --btn: #1f2937;
+  --btn-hover: #374151;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --danger: #ef4444;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:linear-gradient(180deg,#071029 0%, #081220 60%);
+  color:var(--text);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:2rem;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+.container{
+  width:100%;
+  max-width:420px;
+}
+
+.calculator{
+  background:linear-gradient(180deg,var(--panel), #0b1220);
+  border-radius:12px;
+  padding:1rem;
+  box-shadow:0 8px 30px rgba(2,6,23,0.6);
+  border:1px solid rgba(255,255,255,0.03);
+}
+
+.display{
+  background:rgba(255,255,255,0.02);
+  padding:1rem;
+  border-radius:8px;
+  min-height:72px;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-end;
+  justify-content:center;
+  margin-bottom:12px;
+  word-break:break-all;
+}
+
+.previous-operand{
+  color:var(--muted);
+  font-size:0.9rem;
+  min-height:1.1rem;
+}
+
+.current-operand{
+  font-size:1.8rem;
+  font-weight:600;
+  margin-top:4px;
+}
+
+.buttons{
+  display:grid;
+  grid-template-columns: repeat(4,1fr);
+  gap:10px;
+}
+
+.btn{
+  background:var(--btn);
+  color:var(--text);
+  border: none;
+  padding:16px;
+  border-radius:8px;
+  font-size:1.05rem;
+  cursor:pointer;
+  box-shadow:0 4px 10px rgba(2,6,23,0.45);
+  transition:transform .08s ease, background .12s ease;
+  user-select:none;
+}
+
+.btn:active{transform:translateY(1px)}
+.btn:hover{background:var(--btn-hover)}
+
+.operator{
+  background:linear-gradient(180deg,#0ea5a4,#059669);
+}
+
+.function{
+  background:linear-gradient(180deg,#334155,#1f2937);
+}
+
+.equals{
+  background:linear-gradient(180deg,#111827,var(--accent));
+  color:white;
+  grid-column: span 1;
+}
+
+.wide{grid-column: span 2}
+
+.hint{
+  margin-top:10px;
+  color:var(--muted);
+  font-size:0.9rem;
+  text-align:center;
+}
+
+/* Responsive */
+@media (max-width:360px){
+  .btn{padding:12px;font-size:0.95rem}
+  .current-operand{font-size:1.4rem}
+}

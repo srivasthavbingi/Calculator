@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1 class="sr-only">Simple Calculator</h1>
+
+    <div class="calculator" role="application" aria-label="Simple calculator">
+      <div class="display">
+        <div id="previousOperand" class="previous-operand" aria-live="polite"></div>
+        <div id="currentOperand" class="current-operand" aria-live="polite">0</div>
+      </div>
+
+      <div class="buttons">
+        <button class="btn function" data-action="clear">C</button>
+        <button class="btn function" data-action="delete">DEL</button>
+        <button class="btn operator" data-action="/">÷</button>
+
+        <button class="btn number" data-number="7">7</button>
+        <button class="btn number" data-number="8">8</button>
+        <button class="btn number" data-number="9">9</button>
+        <button class="btn operator" data-action="*">×</button>
+
+        <button class="btn number" data-number="4">4</button>
+        <button class="btn number" data-number="5">5</button>
+        <button class="btn number" data-number="6">6</button>
+        <button class="btn operator" data-action="-">−</button>
+
+        <button class="btn number" data-number="1">1</button>
+        <button class="btn number" data-number="2">2</button>
+        <button class="btn number" data-number="3">3</button>
+        <button class="btn operator" data-action="+">+</button>
+
+        <button class="btn number wide" data-number="0">0</button>
+        <button class="btn number" data-number=".">.</button>
+        <button class="btn equals" data-action="=">=</button>
+      </div>
+    </div>
+
+    <p class="hint">You can also use your keyboard: numbers, + - * /, Enter (=), Backspace (DEL), Escape (C).</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
